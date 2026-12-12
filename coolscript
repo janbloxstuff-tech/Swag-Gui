@@ -1053,7 +1053,7 @@ local function C_4()
 		end
 
 		targetPart.CanCollide = false
-		targetPart.CanTouch = false
+		targetPart.CanTouch = true
 		targetPart.CanQuery = true
 		targetPart.Massless = false
 		targetPart.Transparency = 0.75
