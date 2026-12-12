@@ -25,7 +25,7 @@ G2L["6"]["Active"] = true
 G2L["6"]["BorderSizePixel"] = 0
 G2L["6"]["BackgroundColor3"] = Color3.fromRGB(21, 21, 21)
 G2L["6"]["AnchorPoint"] = Vector2.new(0.5, 0.5)
-G2L["6"]["Size"] = UDim2.new(0, 300, 0, 200)
+G2L["6"]["Size"] = UDim2.new(0, 340, 0, 440)
 G2L["6"]["Position"] = UDim2.new(0.5, 0, 0.5, 0)
 G2L["6"]["BorderColor3"] = Color3.fromRGB(0, 0, 0)
 G2L["6"]["Name"] = [[main]]
@@ -1680,13 +1680,13 @@ local function C_4()
 		if isFrameOpen then
 			reopenBtn.Visible = false
 			main.Visible = true
-			main.Size = UDim2.new(0, 306, 0, 10)
+			main.Size = UDim2.new(0, 340, 0, 10)
 			TweenService:Create(main, TweenInfo.new(0.2, Enum.EasingStyle.Quart, Enum.EasingDirection.Out), {
-				Size = UDim2.new(0, 306, 0, 515)
+				Size = UDim2.new(0, 340, 0, 440)
 			}):Play()
 		else
 			local tween = TweenService:Create(main, TweenInfo.new(0.16, Enum.EasingStyle.Quart, Enum.EasingDirection.In), {
-				Size = UDim2.new(0, 306, 0, 10)
+				Size = UDim2.new(0, 340, 0, 10)
 			})
 			tween:Play()
 			tween.Completed:Connect(function()
