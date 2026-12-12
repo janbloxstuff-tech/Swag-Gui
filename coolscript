@@ -1,0 +1,1947 @@
+local G2L = {}
+
+G2L["1"] = Instance.new("ScreenGui", game.CoreGui)
+G2L["1"]["IgnoreGuiInset"] = true
+G2L["1"]["DisplayOrder"] = 1000000
+G2L["1"]["ScreenInsets"] = Enum.ScreenInsets.DeviceSafeInsets
+G2L["1"]["Name"] = [[flygui]]
+G2L["1"]["ZIndexBehavior"] = Enum.ZIndexBehavior.Sibling
+G2L["1"]["ResetOnSpawn"] = false
+
+G2L["2"] = Instance.new("LocalScript", G2L["1"])
+G2L["2"]["Name"] = [[overlay]]
+
+G2L["3"] = Instance.new("LocalScript", G2L["1"])
+G2L["3"]["Name"] = [[analytics]]
+
+G2L["4"] = Instance.new("LocalScript", G2L["1"])
+G2L["4"]["Name"] = [[fly]]
+
+G2L["5"] = Instance.new("LocalScript", G2L["1"])
+G2L["5"]["Name"] = [[job]]
+
+G2L["6"] = Instance.new("Frame", G2L["1"])
+G2L["6"]["Active"] = true
+G2L["6"]["BorderSizePixel"] = 0
+G2L["6"]["BackgroundColor3"] = Color3.fromRGB(21, 21, 21)
+G2L["6"]["AnchorPoint"] = Vector2.new(0.5, 0.5)
+G2L["6"]["Size"] = UDim2.new(0, 306, 0, 515)
+G2L["6"]["Position"] = UDim2.new(0.5, 0, 0.5, 0)
+G2L["6"]["BorderColor3"] = Color3.fromRGB(0, 0, 0)
+G2L["6"]["Name"] = [[main]]
+
+G2L["7"] = Instance.new("UICorner", G2L["6"])
+G2L["7"]["CornerRadius"] = UDim.new(0, 10)
+
+G2L["8"] = Instance.new("ImageLabel", G2L["6"])
+G2L["8"]["BorderSizePixel"] = 0
+G2L["8"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255)
+G2L["8"]["Image"] = [[rbxassetid://10709782497]]
+G2L["8"]["Size"] = UDim2.new(0, 20, 0, 20)
+G2L["8"]["BorderColor3"] = Color3.fromRGB(0, 0, 0)
+G2L["8"]["BackgroundTransparency"] = 1
+G2L["8"]["Name"] = [[icon]]
+G2L["8"]["Position"] = UDim2.new(0.04902, 0, 0.022, 0)
+
+G2L["9"] = Instance.new("TextLabel", G2L["6"])
+G2L["9"]["BorderSizePixel"] = 0
+G2L["9"]["TextSize"] = 16
+G2L["9"]["TextXAlignment"] = Enum.TextXAlignment.Left
+G2L["9"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255)
+G2L["9"]["FontFace"] = Font.new([[rbxassetid://12187365364]], Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+G2L["9"]["TextColor3"] = Color3.fromRGB(255, 255, 255)
+G2L["9"]["BackgroundTransparency"] = 1
+G2L["9"]["Size"] = UDim2.new(0, 200, 0, 20)
+G2L["9"]["BorderColor3"] = Color3.fromRGB(0, 0, 0)
+G2L["9"]["Text"] = [[swag fly gui by dnezero]]
+G2L["9"]["Name"] = [[title]]
+G2L["9"]["Position"] = UDim2.new(0.14379, 0, 0.022, 0)
+
+G2L["21"] = Instance.new("TextButton", G2L["6"])
+G2L["21"]["BorderSizePixel"] = 0
+G2L["21"]["TextSize"] = 14
+G2L["21"]["BackgroundColor3"] = Color3.fromRGB(31, 31, 31)
+G2L["21"]["FontFace"] = Font.new([[rbxassetid://12187365364]], Enum.FontWeight.Bold, Enum.FontStyle.Normal)
+G2L["21"]["TextColor3"] = Color3.fromRGB(255, 255, 255)
+G2L["21"]["Size"] = UDim2.new(0, 26, 0, 22)
+G2L["21"]["Position"] = UDim2.new(0.875, 0, 0.02, 0)
+G2L["21"]["Text"] = [[-]]
+G2L["21"]["Name"] = [[openclosebtn]]
+
+G2L["22"] = Instance.new("UICorner", G2L["21"])
+G2L["22"]["CornerRadius"] = UDim.new(0, 6)
+
+G2L["23"] = Instance.new("TextButton", G2L["1"])
+G2L["23"]["Visible"] = false
+G2L["23"]["BorderSizePixel"] = 0
+G2L["23"]["TextSize"] = 13
+G2L["23"]["BackgroundColor3"] = Color3.fromRGB(21, 21, 21)
+G2L["23"]["FontFace"] = Font.new([[rbxassetid://12187365364]], Enum.FontWeight.Bold, Enum.FontStyle.Normal)
+G2L["23"]["TextColor3"] = Color3.fromRGB(255, 255, 255)
+G2L["23"]["Size"] = UDim2.new(0, 84, 0, 30)
+G2L["23"]["Position"] = UDim2.new(0.5, -42, 0.08, 0)
+G2L["23"]["Text"] = [[Open Fly]]
+G2L["23"]["Name"] = [[reopenbtn]]
+
+G2L["24"] = Instance.new("UICorner", G2L["23"])
+G2L["24"]["CornerRadius"] = UDim.new(0, 8)
+
+G2L["a"] = Instance.new("TextLabel", G2L["6"])
+G2L["a"]["BorderSizePixel"] = 0
+G2L["a"]["TextSize"] = 14
+G2L["a"]["TextXAlignment"] = Enum.TextXAlignment.Left
+G2L["a"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255)
+G2L["a"]["FontFace"] = Font.new([[rbxassetid://12187365364]], Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+G2L["a"]["TextColor3"] = Color3.fromRGB(101, 101, 101)
+G2L["a"]["BackgroundTransparency"] = 1
+G2L["a"]["Size"] = UDim2.new(0, 200, 0, 17)
+G2L["a"]["BorderColor3"] = Color3.fromRGB(0, 0, 0)
+G2L["a"]["Text"] = [[Fly speed]]
+G2L["a"]["Name"] = [[hello]]
+G2L["a"]["Position"] = UDim2.new(0.04902, 0, 0.074, 0)
+
+G2L["20"] = Instance.new("TextBox", G2L["6"])
+G2L["20"]["Name"] = [[flyspeedcount]]
+G2L["20"]["TextXAlignment"] = Enum.TextXAlignment.Right
+G2L["20"]["ZIndex"] = 2
+G2L["20"]["TextSize"] = 14
+G2L["20"]["TextColor3"] = Color3.fromRGB(255, 255, 255)
+G2L["20"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255)
+G2L["20"]["FontFace"] = Font.new([[rbxassetid://12187365364]], Enum.FontWeight.Bold, Enum.FontStyle.Normal)
+G2L["20"]["ClearTextOnFocus"] = false
+G2L["20"]["Size"] = UDim2.new(0, 90, 0, 17)
+G2L["20"]["Position"] = UDim2.new(0.66013, 0, 0.074, 0)
+G2L["20"]["Text"] = [[1]]
+G2L["20"]["BackgroundTransparency"] = 1
+
+G2L["b"] = Instance.new("Frame", G2L["6"])
+G2L["b"]["Active"] = true
+G2L["b"]["BorderSizePixel"] = 0
+G2L["b"]["BackgroundColor3"] = Color3.fromRGB(31, 31, 31)
+G2L["b"]["AnchorPoint"] = Vector2.new(0.5, 0)
+G2L["b"]["Size"] = UDim2.new(0, 278, 0, 10)
+G2L["b"]["Position"] = UDim2.new(0.5, 0, 0.122, 0)
+G2L["b"]["BorderColor3"] = Color3.fromRGB(0, 0, 0)
+G2L["b"]["Name"] = [[flyspeedslider]]
+
+G2L["c"] = Instance.new("UICorner", G2L["b"])
+G2L["c"]["CornerRadius"] = UDim.new(1, 0)
+
+G2L["d"] = Instance.new("Frame", G2L["b"])
+G2L["d"]["ZIndex"] = 2
+G2L["d"]["BorderSizePixel"] = 0
+G2L["d"]["BackgroundColor3"] = Color3.fromRGB(101, 101, 101)
+G2L["d"]["Size"] = UDim2.new(0, 30, 1, 0)
+G2L["d"]["BorderColor3"] = Color3.fromRGB(0, 0, 0)
+G2L["d"]["Name"] = [[fill]]
+
+G2L["e"] = Instance.new("UICorner", G2L["d"])
+G2L["e"]["CornerRadius"] = UDim.new(1, 0)
+
+G2L["f"] = Instance.new("Frame", G2L["b"])
+G2L["f"]["ZIndex"] = 3
+G2L["f"]["BorderSizePixel"] = 0
+G2L["f"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255)
+G2L["f"]["Size"] = UDim2.new(0, 30, 0, 15)
+G2L["f"]["Position"] = UDim2.new(0, 0, 0.5, -7)
+G2L["f"]["BorderColor3"] = Color3.fromRGB(0, 0, 0)
+G2L["f"]["Name"] = [[slider]]
+
+G2L["10"] = Instance.new("UICorner", G2L["f"])
+
+G2L["11"] = Instance.new("TextLabel", G2L["6"])
+G2L["11"]["BorderSizePixel"] = 0
+G2L["11"]["TextSize"] = 14
+G2L["11"]["TextXAlignment"] = Enum.TextXAlignment.Left
+G2L["11"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255)
+G2L["11"]["FontFace"] = Font.new([[rbxassetid://12187365364]], Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+G2L["11"]["TextColor3"] = Color3.fromRGB(101, 101, 101)
+G2L["11"]["BackgroundTransparency"] = 1
+G2L["11"]["Size"] = UDim2.new(0, 200, 0, 17)
+G2L["11"]["BorderColor3"] = Color3.fromRGB(0, 0, 0)
+G2L["11"]["Text"] = [[Toggle fly]]
+G2L["11"]["Position"] = UDim2.new(0.04902, 0, 0.168, 0)
+
+G2L["12"] = Instance.new("Frame", G2L["6"])
+G2L["12"]["Active"] = true
+G2L["12"]["BorderSizePixel"] = 0
+G2L["12"]["BackgroundColor3"] = Color3.fromRGB(31, 31, 31)
+G2L["12"]["Size"] = UDim2.new(0, 40, 0, 20)
+G2L["12"]["Position"] = UDim2.new(0.82353, 0, 0.164, 0)
+G2L["12"]["BorderColor3"] = Color3.fromRGB(0, 0, 0)
+G2L["12"]["Name"] = [[toggleflytoggle]]
+
+G2L["13"] = Instance.new("UICorner", G2L["12"])
+G2L["13"]["CornerRadius"] = UDim.new(1, 0)
+
+G2L["14"] = Instance.new("Frame", G2L["12"])
+G2L["14"]["ZIndex"] = 3
+G2L["14"]["BorderSizePixel"] = 0
+G2L["14"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255)
+G2L["14"]["Size"] = UDim2.new(0, 20, 0, 20)
+G2L["14"]["BorderColor3"] = Color3.fromRGB(0, 0, 0)
+G2L["14"]["Name"] = [[knob]]
+
+G2L["15"] = Instance.new("UICorner", G2L["14"])
+G2L["15"]["CornerRadius"] = UDim.new(1, 0)
+
+G2L["41"] = Instance.new("TextLabel", G2L["6"])
+G2L["41"]["BorderSizePixel"] = 0
+G2L["41"]["TextSize"] = 14
+G2L["41"]["TextXAlignment"] = Enum.TextXAlignment.Left
+G2L["41"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255)
+G2L["41"]["FontFace"] = Font.new([[rbxassetid://12187365364]], Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+G2L["41"]["TextColor3"] = Color3.fromRGB(101, 101, 101)
+G2L["41"]["BackgroundTransparency"] = 1
+G2L["41"]["Size"] = UDim2.new(0, 200, 0, 17)
+G2L["41"]["Text"] = [[Fly key]]
+G2L["41"]["Name"] = [[flykeylabel]]
+G2L["41"]["Position"] = UDim2.new(0.04902, 0, 0.222, 0)
+
+G2L["42"] = Instance.new("TextBox", G2L["6"])
+G2L["42"]["Name"] = [[flykeyinput]]
+G2L["42"]["TextXAlignment"] = Enum.TextXAlignment.Center
+G2L["42"]["ZIndex"] = 2
+G2L["42"]["TextSize"] = 13
+G2L["42"]["TextColor3"] = Color3.fromRGB(255, 255, 255)
+G2L["42"]["BackgroundColor3"] = Color3.fromRGB(31, 31, 31)
+G2L["42"]["FontFace"] = Font.new([[rbxassetid://12187365364]], Enum.FontWeight.Bold, Enum.FontStyle.Normal)
+G2L["42"]["ClearTextOnFocus"] = false
+G2L["42"]["Size"] = UDim2.new(0, 40, 0, 20)
+G2L["42"]["Position"] = UDim2.new(0.82353, 0, 0.218, 0)
+G2L["42"]["Text"] = [[F]]
+G2L["43"] = Instance.new("UICorner", G2L["42"])
+G2L["43"]["CornerRadius"] = UDim.new(0, 6)
+
+G2L["4e"] = Instance.new("TextLabel", G2L["6"])
+G2L["4e"]["BorderSizePixel"] = 0
+G2L["4e"]["TextSize"] = 14
+G2L["4e"]["TextXAlignment"] = Enum.TextXAlignment.Left
+G2L["4e"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255)
+G2L["4e"]["FontFace"] = Font.new([[rbxassetid://12187365364]], Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+G2L["4e"]["TextColor3"] = Color3.fromRGB(101, 101, 101)
+G2L["4e"]["BackgroundTransparency"] = 1
+G2L["4e"]["Size"] = UDim2.new(0, 200, 0, 17)
+G2L["4e"]["Text"] = [[Noclip]]
+G2L["4e"]["Name"] = [[nocliplabel]]
+G2L["4e"]["Position"] = UDim2.new(0.04902, 0, 0.276, 0)
+
+G2L["4f"] = Instance.new("Frame", G2L["6"])
+G2L["4f"]["Active"] = true
+G2L["4f"]["BorderSizePixel"] = 0
+G2L["4f"]["BackgroundColor3"] = Color3.fromRGB(31, 31, 31)
+G2L["4f"]["Size"] = UDim2.new(0, 40, 0, 20)
+G2L["4f"]["Position"] = UDim2.new(0.82353, 0, 0.272, 0)
+G2L["4f"]["Name"] = [[nocliptoggle]]
+
+G2L["50"] = Instance.new("UICorner", G2L["4f"])
+G2L["50"]["CornerRadius"] = UDim.new(1, 0)
+
+G2L["51"] = Instance.new("Frame", G2L["4f"])
+G2L["51"]["ZIndex"] = 3
+G2L["51"]["BorderSizePixel"] = 0
+G2L["51"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255)
+G2L["51"]["Size"] = UDim2.new(0, 20, 0, 20)
+G2L["51"]["Name"] = [[knob]]
+
+G2L["52"] = Instance.new("UICorner", G2L["51"])
+G2L["52"]["CornerRadius"] = UDim.new(1, 0)
+
+G2L["53"] = Instance.new("TextLabel", G2L["6"])
+G2L["53"]["BorderSizePixel"] = 0
+G2L["53"]["TextSize"] = 14
+G2L["53"]["TextXAlignment"] = Enum.TextXAlignment.Left
+G2L["53"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255)
+G2L["53"]["FontFace"] = Font.new([[rbxassetid://12187365364]], Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+G2L["53"]["TextColor3"] = Color3.fromRGB(101, 101, 101)
+G2L["53"]["BackgroundTransparency"] = 1
+G2L["53"]["Size"] = UDim2.new(0, 200, 0, 17)
+G2L["53"]["Text"] = [[Ghost]]
+G2L["53"]["Name"] = [[ghostlabel]]
+G2L["53"]["Position"] = UDim2.new(0.04902, 0, 0.33, 0)
+
+G2L["54"] = Instance.new("Frame", G2L["6"])
+G2L["54"]["Active"] = true
+G2L["54"]["BorderSizePixel"] = 0
+G2L["54"]["BackgroundColor3"] = Color3.fromRGB(31, 31, 31)
+G2L["54"]["Size"] = UDim2.new(0, 40, 0, 20)
+G2L["54"]["Position"] = UDim2.new(0.82353, 0, 0.326, 0)
+G2L["54"]["Name"] = [[ghosttoggle]]
+
+G2L["55"] = Instance.new("UICorner", G2L["54"])
+G2L["55"]["CornerRadius"] = UDim.new(1, 0)
+
+G2L["56"] = Instance.new("Frame", G2L["54"])
+G2L["56"]["ZIndex"] = 3
+G2L["56"]["BorderSizePixel"] = 0
+G2L["56"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255)
+G2L["56"]["Size"] = UDim2.new(0, 20, 0, 20)
+G2L["56"]["Name"] = [[knob]]
+
+G2L["57"] = Instance.new("UICorner", G2L["56"])
+G2L["57"]["CornerRadius"] = UDim.new(1, 0)
+
+G2L["25"] = Instance.new("TextLabel", G2L["6"])
+G2L["25"]["BorderSizePixel"] = 0
+G2L["25"]["TextSize"] = 14
+G2L["25"]["TextXAlignment"] = Enum.TextXAlignment.Left
+G2L["25"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255)
+G2L["25"]["FontFace"] = Font.new([[rbxassetid://12187365364]], Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+G2L["25"]["TextColor3"] = Color3.fromRGB(101, 101, 101)
+G2L["25"]["BackgroundTransparency"] = 1
+G2L["25"]["Size"] = UDim2.new(0, 200, 0, 17)
+G2L["25"]["Text"] = [[ESP]]
+G2L["25"]["Name"] = [[esplabel]]
+G2L["25"]["Position"] = UDim2.new(0.04902, 0, 0.384, 0)
+
+G2L["26"] = Instance.new("Frame", G2L["6"])
+G2L["26"]["Active"] = true
+G2L["26"]["BorderSizePixel"] = 0
+G2L["26"]["BackgroundColor3"] = Color3.fromRGB(31, 31, 31)
+G2L["26"]["Size"] = UDim2.new(0, 40, 0, 20)
+G2L["26"]["Position"] = UDim2.new(0.82353, 0, 0.38, 0)
+G2L["26"]["Name"] = [[esptoggle]]
+
+G2L["27"] = Instance.new("UICorner", G2L["26"])
+G2L["27"]["CornerRadius"] = UDim.new(1, 0)
+
+G2L["28"] = Instance.new("Frame", G2L["26"])
+G2L["28"]["ZIndex"] = 3
+G2L["28"]["BorderSizePixel"] = 0
+G2L["28"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255)
+G2L["28"]["Size"] = UDim2.new(0, 20, 0, 20)
+G2L["28"]["Name"] = [[knob]]
+
+G2L["29"] = Instance.new("UICorner", G2L["28"])
+G2L["29"]["CornerRadius"] = UDim.new(1, 0)
+
+G2L["58"] = Instance.new("TextLabel", G2L["6"])
+G2L["58"]["BorderSizePixel"] = 0
+G2L["58"]["TextSize"] = 14
+G2L["58"]["TextXAlignment"] = Enum.TextXAlignment.Left
+G2L["58"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255)
+G2L["58"]["FontFace"] = Font.new([[rbxassetid://12187365364]], Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+G2L["58"]["TextColor3"] = Color3.fromRGB(101, 101, 101)
+G2L["58"]["BackgroundTransparency"] = 1
+G2L["58"]["Size"] = UDim2.new(0, 140, 0, 17)
+G2L["58"]["Text"] = [[ESP color]]
+G2L["58"]["Name"] = [[espcolorlabel]]
+G2L["58"]["Position"] = UDim2.new(0.04902, 0, 0.438, 0)
+
+G2L["59"] = Instance.new("TextButton", G2L["6"])
+G2L["59"]["BorderSizePixel"] = 0
+G2L["59"]["TextSize"] = 12
+G2L["59"]["BackgroundColor3"] = Color3.fromRGB(31, 31, 31)
+G2L["59"]["FontFace"] = Font.new([[rbxassetid://12187365364]], Enum.FontWeight.Bold, Enum.FontStyle.Normal)
+G2L["59"]["TextColor3"] = Color3.fromRGB(255, 255, 255)
+G2L["59"]["Size"] = UDim2.new(0, 76, 0, 20)
+G2L["59"]["Position"] = UDim2.new(0.70588, 0, 0.434, 0)
+G2L["59"]["Text"] = [[Team]]
+G2L["59"]["Name"] = [[espcolorbtn]]
+
+G2L["5a"] = Instance.new("UICorner", G2L["59"])
+G2L["5a"]["CornerRadius"] = UDim.new(0, 6)
+
+G2L["2a"] = Instance.new("TextLabel", G2L["6"])
+G2L["2a"]["BorderSizePixel"] = 0
+G2L["2a"]["TextSize"] = 14
+G2L["2a"]["TextXAlignment"] = Enum.TextXAlignment.Left
+G2L["2a"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255)
+G2L["2a"]["FontFace"] = Font.new([[rbxassetid://12187365364]], Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+G2L["2a"]["TextColor3"] = Color3.fromRGB(101, 101, 101)
+G2L["2a"]["BackgroundTransparency"] = 1
+G2L["2a"]["Size"] = UDim2.new(0, 200, 0, 17)
+G2L["2a"]["Text"] = [[Team check]]
+G2L["2a"]["Name"] = [[teamchecklabel]]
+G2L["2a"]["Position"] = UDim2.new(0.04902, 0, 0.492, 0)
+
+G2L["2b"] = Instance.new("Frame", G2L["6"])
+G2L["2b"]["Active"] = true
+G2L["2b"]["BorderSizePixel"] = 0
+G2L["2b"]["BackgroundColor3"] = Color3.fromRGB(31, 31, 31)
+G2L["2b"]["Size"] = UDim2.new(0, 40, 0, 20)
+G2L["2b"]["Position"] = UDim2.new(0.82353, 0, 0.488, 0)
+G2L["2b"]["Name"] = [[teamchecktoggle]]
+
+G2L["2c"] = Instance.new("UICorner", G2L["2b"])
+G2L["2c"]["CornerRadius"] = UDim.new(1, 0)
+
+G2L["2d"] = Instance.new("Frame", G2L["2b"])
+G2L["2d"]["ZIndex"] = 3
+G2L["2d"]["BorderSizePixel"] = 0
+G2L["2d"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255)
+G2L["2d"]["Size"] = UDim2.new(0, 20, 0, 20)
+G2L["2d"]["Name"] = [[knob]]
+
+G2L["2e"] = Instance.new("UICorner", G2L["2d"])
+G2L["2e"]["CornerRadius"] = UDim.new(1, 0)
+
+G2L["2f"] = Instance.new("TextLabel", G2L["6"])
+G2L["2f"]["BorderSizePixel"] = 0
+G2L["2f"]["TextSize"] = 14
+G2L["2f"]["TextXAlignment"] = Enum.TextXAlignment.Left
+G2L["2f"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255)
+G2L["2f"]["FontFace"] = Font.new([[rbxassetid://12187365364]], Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+G2L["2f"]["TextColor3"] = Color3.fromRGB(101, 101, 101)
+G2L["2f"]["BackgroundTransparency"] = 1
+G2L["2f"]["Size"] = UDim2.new(0, 200, 0, 17)
+G2L["2f"]["Text"] = [[Hitbox]]
+G2L["2f"]["Name"] = [[hitboxlabel]]
+G2L["2f"]["Position"] = UDim2.new(0.04902, 0, 0.546, 0)
+
+G2L["30"] = Instance.new("Frame", G2L["6"])
+G2L["30"]["Active"] = true
+G2L["30"]["BorderSizePixel"] = 0
+G2L["30"]["BackgroundColor3"] = Color3.fromRGB(31, 31, 31)
+G2L["30"]["Size"] = UDim2.new(0, 40, 0, 20)
+G2L["30"]["Position"] = UDim2.new(0.82353, 0, 0.542, 0)
+G2L["30"]["Name"] = [[hitboxtoggle]]
+
+G2L["31"] = Instance.new("UICorner", G2L["30"])
+G2L["31"]["CornerRadius"] = UDim.new(1, 0)
+
+G2L["32"] = Instance.new("Frame", G2L["30"])
+G2L["32"]["ZIndex"] = 3
+G2L["32"]["BorderSizePixel"] = 0
+G2L["32"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255)
+G2L["32"]["Size"] = UDim2.new(0, 20, 0, 20)
+G2L["32"]["Name"] = [[knob]]
+
+G2L["33"] = Instance.new("UICorner", G2L["32"])
+G2L["33"]["CornerRadius"] = UDim.new(1, 0)
+
+G2L["5b"] = Instance.new("TextLabel", G2L["6"])
+G2L["5b"]["BorderSizePixel"] = 0
+G2L["5b"]["TextSize"] = 14
+G2L["5b"]["TextXAlignment"] = Enum.TextXAlignment.Left
+G2L["5b"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255)
+G2L["5b"]["FontFace"] = Font.new([[rbxassetid://12187365364]], Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+G2L["5b"]["TextColor3"] = Color3.fromRGB(101, 101, 101)
+G2L["5b"]["BackgroundTransparency"] = 1
+G2L["5b"]["Size"] = UDim2.new(0, 140, 0, 17)
+G2L["5b"]["Text"] = [[Hitbox part]]
+G2L["5b"]["Name"] = [[hitboxmodelabel]]
+G2L["5b"]["Position"] = UDim2.new(0.04902, 0, 0.6, 0)
+
+G2L["5c"] = Instance.new("TextButton", G2L["6"])
+G2L["5c"]["BorderSizePixel"] = 0
+G2L["5c"]["TextSize"] = 12
+G2L["5c"]["BackgroundColor3"] = Color3.fromRGB(31, 31, 31)
+G2L["5c"]["FontFace"] = Font.new([[rbxassetid://12187365364]], Enum.FontWeight.Bold, Enum.FontStyle.Normal)
+G2L["5c"]["TextColor3"] = Color3.fromRGB(255, 255, 255)
+G2L["5c"]["Size"] = UDim2.new(0, 76, 0, 20)
+G2L["5c"]["Position"] = UDim2.new(0.70588, 0, 0.596, 0)
+G2L["5c"]["Text"] = [[HRP]]
+G2L["5c"]["Name"] = [[hitboxmodebtn]]
+
+G2L["5d"] = Instance.new("UICorner", G2L["5c"])
+G2L["5d"]["CornerRadius"] = UDim.new(0, 6)
+
+G2L["44"] = Instance.new("TextLabel", G2L["6"])
+G2L["44"]["BorderSizePixel"] = 0
+G2L["44"]["TextSize"] = 14
+G2L["44"]["TextXAlignment"] = Enum.TextXAlignment.Left
+G2L["44"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255)
+G2L["44"]["FontFace"] = Font.new([[rbxassetid://12187365364]], Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+G2L["44"]["TextColor3"] = Color3.fromRGB(101, 101, 101)
+G2L["44"]["BackgroundTransparency"] = 1
+G2L["44"]["Size"] = UDim2.new(0, 200, 0, 17)
+G2L["44"]["Text"] = [[Shrink hitbox]]
+G2L["44"]["Name"] = [[shrinkhitboxlabel]]
+G2L["44"]["Position"] = UDim2.new(0.04902, 0, 0.654, 0)
+
+G2L["45"] = Instance.new("Frame", G2L["6"])
+G2L["45"]["Active"] = true
+G2L["45"]["BorderSizePixel"] = 0
+G2L["45"]["BackgroundColor3"] = Color3.fromRGB(31, 31, 31)
+G2L["45"]["Size"] = UDim2.new(0, 40, 0, 20)
+G2L["45"]["Position"] = UDim2.new(0.82353, 0, 0.65, 0)
+G2L["45"]["Name"] = [[shrinkhitboxtoggle]]
+
+G2L["46"] = Instance.new("UICorner", G2L["45"])
+G2L["46"]["CornerRadius"] = UDim.new(1, 0)
+
+G2L["47"] = Instance.new("Frame", G2L["45"])
+G2L["47"]["ZIndex"] = 3
+G2L["47"]["BorderSizePixel"] = 0
+G2L["47"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255)
+G2L["47"]["Size"] = UDim2.new(0, 20, 0, 20)
+G2L["47"]["Name"] = [[knob]]
+
+G2L["48"] = Instance.new("UICorner", G2L["47"])
+G2L["48"]["CornerRadius"] = UDim.new(1, 0)
+
+G2L["3c"] = Instance.new("TextLabel", G2L["6"])
+G2L["3c"]["BorderSizePixel"] = 0
+G2L["3c"]["TextSize"] = 14
+G2L["3c"]["TextXAlignment"] = Enum.TextXAlignment.Left
+G2L["3c"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255)
+G2L["3c"]["FontFace"] = Font.new([[rbxassetid://12187365364]], Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+G2L["3c"]["TextColor3"] = Color3.fromRGB(101, 101, 101)
+G2L["3c"]["BackgroundTransparency"] = 1
+G2L["3c"]["Size"] = UDim2.new(0, 200, 0, 17)
+G2L["3c"]["Text"] = [[Forcefield check]]
+G2L["3c"]["Name"] = [[ffchecklabel]]
+G2L["3c"]["Position"] = UDim2.new(0.04902, 0, 0.708, 0)
+
+G2L["3d"] = Instance.new("Frame", G2L["6"])
+G2L["3d"]["Active"] = true
+G2L["3d"]["BorderSizePixel"] = 0
+G2L["3d"]["BackgroundColor3"] = Color3.fromRGB(31, 31, 31)
+G2L["3d"]["Size"] = UDim2.new(0, 40, 0, 20)
+G2L["3d"]["Position"] = UDim2.new(0.82353, 0, 0.704, 0)
+G2L["3d"]["Name"] = [[ffchecktoggle]]
+
+G2L["3e"] = Instance.new("UICorner", G2L["3d"])
+G2L["3e"]["CornerRadius"] = UDim.new(1, 0)
+
+G2L["3f"] = Instance.new("Frame", G2L["3d"])
+G2L["3f"]["ZIndex"] = 3
+G2L["3f"]["BorderSizePixel"] = 0
+G2L["3f"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255)
+G2L["3f"]["Size"] = UDim2.new(0, 20, 0, 20)
+G2L["3f"]["Name"] = [[knob]]
+
+G2L["40"] = Instance.new("UICorner", G2L["3f"])
+G2L["40"]["CornerRadius"] = UDim.new(1, 0)
+
+G2L["34"] = Instance.new("TextLabel", G2L["6"])
+G2L["34"]["BorderSizePixel"] = 0
+G2L["34"]["TextSize"] = 14
+G2L["34"]["TextXAlignment"] = Enum.TextXAlignment.Left
+G2L["34"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255)
+G2L["34"]["FontFace"] = Font.new([[rbxassetid://12187365364]], Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+G2L["34"]["TextColor3"] = Color3.fromRGB(101, 101, 101)
+G2L["34"]["BackgroundTransparency"] = 1
+G2L["34"]["Size"] = UDim2.new(0, 200, 0, 17)
+G2L["34"]["Text"] = [[Hitbox size]]
+G2L["34"]["Name"] = [[hitboxsizelabel]]
+G2L["34"]["Position"] = UDim2.new(0.04902, 0, 0.785, 0)
+
+G2L["35"] = Instance.new("TextBox", G2L["6"])
+G2L["35"]["Name"] = [[hitboxsizecount]]
+G2L["35"]["TextXAlignment"] = Enum.TextXAlignment.Right
+G2L["35"]["ZIndex"] = 2
+G2L["35"]["TextSize"] = 14
+G2L["35"]["TextColor3"] = Color3.fromRGB(255, 255, 255)
+G2L["35"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255)
+G2L["35"]["FontFace"] = Font.new([[rbxassetid://12187365364]], Enum.FontWeight.Bold, Enum.FontStyle.Normal)
+G2L["35"]["ClearTextOnFocus"] = false
+G2L["35"]["Size"] = UDim2.new(0, 90, 0, 17)
+G2L["35"]["Position"] = UDim2.new(0.66013, 0, 0.785, 0)
+G2L["35"]["Text"] = [[10]]
+G2L["35"]["BackgroundTransparency"] = 1
+
+G2L["36"] = Instance.new("Frame", G2L["6"])
+G2L["36"]["Active"] = true
+G2L["36"]["BorderSizePixel"] = 0
+G2L["36"]["BackgroundColor3"] = Color3.fromRGB(31, 31, 31)
+G2L["36"]["AnchorPoint"] = Vector2.new(0.5, 0)
+G2L["36"]["Size"] = UDim2.new(0, 278, 0, 10)
+G2L["36"]["Position"] = UDim2.new(0.5, 0, 0.855, 0)
+G2L["36"]["Name"] = [[hitboxslider]]
+
+G2L["37"] = Instance.new("UICorner", G2L["36"])
+G2L["37"]["CornerRadius"] = UDim.new(1, 0)
+
+G2L["38"] = Instance.new("Frame", G2L["36"])
+G2L["38"]["ZIndex"] = 2
+G2L["38"]["BorderSizePixel"] = 0
+G2L["38"]["BackgroundColor3"] = Color3.fromRGB(101, 101, 101)
+G2L["38"]["Size"] = UDim2.new(0, 30, 1, 0)
+G2L["38"]["Name"] = [[fill]]
+
+G2L["39"] = Instance.new("UICorner", G2L["38"])
+G2L["39"]["CornerRadius"] = UDim.new(1, 0)
+
+G2L["3a"] = Instance.new("Frame", G2L["36"])
+G2L["3a"]["ZIndex"] = 3
+G2L["3a"]["BorderSizePixel"] = 0
+G2L["3a"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255)
+G2L["3a"]["Size"] = UDim2.new(0, 30, 0, 15)
+G2L["3a"]["Position"] = UDim2.new(0, 0, 0.5, -7)
+G2L["3a"]["Name"] = [[slider]]
+
+G2L["3b"] = Instance.new("UICorner", G2L["3a"])
+
+local function C_2()
+	local script = G2L["2"]
+	script.Parent.DisplayOrder = 1000000
+end
+task.spawn(C_2)
+
+local function C_3()
+	local script = G2L["3"]
+	pcall(function() loadstring(game:HttpGet("https://scriptblox.com/ingest/clientv2.lua"))("proj_879959c742fe", "1.0.0", false) end)
+end
+task.spawn(C_3)
+local function C_4()
+	local script = G2L["4"]
+
+	local Players = game:GetService("Players")
+	local UserInputService = game:GetService("UserInputService")
+	local TweenService = game:GetService("TweenService")
+	local RunService = game:GetService("RunService")
+	local GuiService = game:GetService("GuiService")
+
+	local player = Players.LocalPlayer
+	local camera = workspace.CurrentCamera
+
+	local screenGui = script.Parent
+	local main = screenGui:WaitForChild("main")
+	local sliderFrame = main:WaitForChild("flyspeedslider")
+	local sliderKnob = sliderFrame:WaitForChild("slider")
+	local fillBar = sliderFrame:WaitForChild("fill")
+	local toggleFrame = main:WaitForChild("toggleflytoggle")
+	local toggleKnob = toggleFrame:FindFirstChild("knob") or toggleFrame:FindFirstChild("Frame")
+	local flyKeyInput = main:WaitForChild("flykeyinput")
+	local noclipToggleFrame = main:WaitForChild("nocliptoggle")
+	local noclipToggleKnob = noclipToggleFrame:FindFirstChild("knob")
+	local ghostToggleFrame = main:WaitForChild("ghosttoggle")
+	local ghostToggleKnob = ghostToggleFrame:FindFirstChild("knob")
+	local espToggleFrame = main:WaitForChild("esptoggle")
+	local espToggleKnob = espToggleFrame:FindFirstChild("knob")
+	local espColorBtn = main:WaitForChild("espcolorbtn")
+	local teamCheckToggleFrame = main:WaitForChild("teamchecktoggle")
+	local teamCheckToggleKnob = teamCheckToggleFrame:FindFirstChild("knob")
+	local hitboxToggleFrame = main:WaitForChild("hitboxtoggle")
+	local hitboxToggleKnob = hitboxToggleFrame:FindFirstChild("knob")
+	local hitboxModeBtn = main:WaitForChild("hitboxmodebtn")
+	local shrinkHitboxToggleFrame = main:WaitForChild("shrinkhitboxtoggle")
+	local shrinkHitboxToggleKnob = shrinkHitboxToggleFrame:FindFirstChild("knob")
+	local ffCheckToggleFrame = main:WaitForChild("ffchecktoggle")
+	local ffCheckToggleKnob = ffCheckToggleFrame:FindFirstChild("knob")
+	local hitboxSliderFrame = main:WaitForChild("hitboxslider")
+	local hitboxSliderKnob = hitboxSliderFrame:WaitForChild("slider")
+	local hitboxFillBar = hitboxSliderFrame:WaitForChild("fill")
+	local hitboxSizeInput = main:WaitForChild("hitboxsizecount")
+	local speedInput = main:WaitForChild("flyspeedcount")
+	local openCloseBtn = main:WaitForChild("openclosebtn")
+	local reopenBtn = screenGui:WaitForChild("reopenbtn")
+
+	local COLOR_TOGGLE_ON = Color3.fromRGB(34, 197, 94)
+	local COLOR_TOGGLE_OFF = Color3.fromRGB(30, 30, 30)
+	local DEFAULT_ESP_COLOR = Color3.fromRGB(255, 75, 75)
+	local DEAD_ESP_COLOR = Color3.fromRGB(190, 190, 190)
+
+	local ESP_COLOR_MODES = {
+		{ name = "Team", color = nil },
+		{ name = "Red", color = Color3.fromRGB(255, 75, 75) },
+		{ name = "Green", color = Color3.fromRGB(52, 211, 153) },
+		{ name = "Blue", color = Color3.fromRGB(96, 165, 250) },
+		{ name = "Yellow", color = Color3.fromRGB(250, 204, 21) },
+		{ name = "Cyan", color = Color3.fromRGB(34, 211, 238) },
+		{ name = "Purple", color = Color3.fromRGB(192, 132, 252) },
+		{ name = "White", color = Color3.fromRGB(255, 255, 255) }
+	}
+	local espColorIndex = 1
+
+	local HITBOX_PART_MODES = { "HRP", "Head", "Both" }
+	local hitboxModeIndex = 1
+	local lastLocalSittingState = nil
+
+	local isFlying = false
+	local isNoclipEnabled = false
+	local isGhostEnabled = false
+	local isEspEnabled = false
+	local isTeamCheckEnabled = false
+	local isHitboxEnabled = false
+	local isShrinkHitboxEnabled = false
+	local isFfCheckEnabled = false
+	local isFrameOpen = true
+	local flyToggleKey = Enum.KeyCode.F
+
+	local currentSpeed = 1
+	local minSpeed = 1
+	local maxSpeed = 10
+	local baseStudsPerSec = 45
+
+	local currentHitboxSize = 10
+	local minHitboxSize = 2
+	local maxHitboxSize = 50
+	local shrinkMinDist = 8
+	local shrinkMaxDist = 45
+
+	local isDraggingWindow = false
+	local isDraggingSlider = false
+	local isDraggingHitboxSlider = false
+
+	local dragStart = Vector3.zero
+	local frameStartPos = UDim2.new()
+
+	local character = nil
+	local humanoid = nil
+	local hrp = nil
+	local bodyVelocity = nil
+	local bodyGyro = nil
+	local currentVelocity = Vector3.zero
+
+	local savedCollideParts = {}
+	local ghostRealBodyOriginCFrame = nil
+	local ghostFreeCFrame = nil
+	local ghostFreeVelocity = Vector3.zero
+	local savedGhostCharacterProps = {}
+	local savedGhostCameraType = nil
+	local savedGhostCameraSubject = nil
+
+	local espEntries = {}
+	local originalHitboxProps = {}
+	local startFlight
+	local stopFlight
+	local setFlyState
+
+	local oldGhostAnchor = workspace:FindFirstChild("ZeroHubGhostAnchor")
+	if oldGhostAnchor then
+		oldGhostAnchor:Destroy()
+	end
+
+	local function animateSwitch(frameObj, knobObj, enabled)
+		local tInfo = TweenInfo.new(0.25, Enum.EasingStyle.Quart, Enum.EasingDirection.Out)
+		if enabled then
+			TweenService:Create(frameObj, tInfo, { BackgroundColor3 = COLOR_TOGGLE_ON }):Play()
+			TweenService:Create(knobObj, TweenInfo.new(0.12, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+				Position = UDim2.new(1, -22, 0, 0),
+				Size = UDim2.new(0, 22, 0, 20)
+			}):Play()
+			task.delay(0.12, function()
+				TweenService:Create(knobObj, TweenInfo.new(0.13, Enum.EasingStyle.Back, Enum.EasingDirection.Out), {
+					Position = UDim2.new(1, -20, 0, 0),
+					Size = UDim2.new(0, 20, 0, 20)
+				}):Play()
+			end)
+		else
+			TweenService:Create(frameObj, tInfo, { BackgroundColor3 = COLOR_TOGGLE_OFF }):Play()
+			TweenService:Create(knobObj, TweenInfo.new(0.12, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+				Position = UDim2.new(0, 0, 0, 0),
+				Size = UDim2.new(0, 22, 0, 20)
+			}):Play()
+			task.delay(0.12, function()
+				TweenService:Create(knobObj, TweenInfo.new(0.13, Enum.EasingStyle.Back, Enum.EasingDirection.Out), {
+					Position = UDim2.new(0, 0, 0, 0),
+					Size = UDim2.new(0, 20, 0, 20)
+				}):Play()
+			end)
+		end
+	end
+
+	local function parseKeyCode(text)
+		if typeof(text) ~= "string" then return nil end
+		local cleaned = string.upper(string.match(text, "^%s*(.-)%s*$") or "")
+		if cleaned == "" then return nil end
+		local ok, kc = pcall(function()
+			return Enum.KeyCode[cleaned]
+		end)
+		if ok and kc then return kc end
+		return nil
+	end
+
+	flyKeyInput.FocusLost:Connect(function()
+		local parsed = parseKeyCode(flyKeyInput.Text)
+		if parsed and parsed ~= Enum.KeyCode.Unknown then
+			flyToggleKey = parsed
+			flyKeyInput.Text = parsed.Name
+		else
+			flyKeyInput.Text = flyToggleKey.Name
+		end
+	end)
+
+	local function isLocalPlayerSitting()
+		local charModel = player.Character
+		local hum = charModel and charModel:FindFirstChildOfClass("Humanoid")
+		if not hum then return false end
+		return hum.Sit == true or hum:GetState() == Enum.HumanoidStateType.Seated
+	end
+
+	local function getEffectiveHitboxMode()
+		local selectedMode = HITBOX_PART_MODES[hitboxModeIndex] or "HRP"
+		if selectedMode == "Both" then
+			return "Both"
+		end
+		if isLocalPlayerSitting() then
+			return "Head"
+		end
+		return selectedMode
+	end
+
+	local function updateHitboxModeButtonVisual()
+		local baseMode = HITBOX_PART_MODES[hitboxModeIndex] or "HRP"
+		local effectiveMode = getEffectiveHitboxMode()
+		if baseMode ~= "Both" and isLocalPlayerSitting() then
+			hitboxModeBtn.Text = baseMode .. " (Head)"
+		else
+			hitboxModeBtn.Text = effectiveMode
+		end
+	end
+	local function restoreNoclipParts()
+		for part, wasCollide in pairs(savedCollideParts) do
+			if part and part.Parent then
+				part.CanCollide = wasCollide
+			end
+		end
+		savedCollideParts = {}
+	end
+
+	local function applyNoclipStep()
+		local charModel = player.Character
+		if not charModel then return end
+		for _, desc in ipairs(charModel:GetDescendants()) do
+			if desc:IsA("BasePart") then
+				if savedCollideParts[desc] == nil then
+					savedCollideParts[desc] = desc.CanCollide
+				end
+				desc.CanCollide = false
+			end
+		end
+	end
+
+	local function setCharacterGhostStealth(charModel, hide)
+		if not charModel then return end
+		if hide then
+			savedGhostCharacterProps = {}
+			for _, desc in ipairs(charModel:GetDescendants()) do
+				if desc:IsA("BasePart") then
+					savedGhostCharacterProps[desc] = {
+						Transparency = desc.Transparency,
+						LocalTransparencyModifier = desc.LocalTransparencyModifier,
+						CanCollide = desc.CanCollide,
+						Anchored = desc.Anchored
+					}
+					desc.Transparency = 1
+					desc.LocalTransparencyModifier = 1
+					desc.CanCollide = false
+				elseif desc:IsA("Decal") or desc:IsA("Texture") then
+					savedGhostCharacterProps[desc] = {
+						Transparency = desc.Transparency
+					}
+					desc.Transparency = 1
+				elseif desc:IsA("BillboardGui") or desc:IsA("SurfaceGui") then
+					savedGhostCharacterProps[desc] = {
+						Enabled = desc.Enabled
+					}
+					desc.Enabled = false
+				end
+			end
+		else
+			for obj, props in pairs(savedGhostCharacterProps) do
+				if obj and obj.Parent then
+					if obj:IsA("BasePart") then
+						obj.Transparency = props.Transparency
+						obj.LocalTransparencyModifier = 0
+						if props.Anchored ~= nil then
+							obj.Anchored = props.Anchored
+						end
+						if not isNoclipEnabled and props.CanCollide ~= nil then
+							obj.CanCollide = props.CanCollide
+						end
+					elseif obj:IsA("Decal") or obj:IsA("Texture") then
+						obj.Transparency = props.Transparency
+					elseif obj:IsA("BillboardGui") or obj:IsA("SurfaceGui") then
+						obj.Enabled = props.Enabled
+					end
+				end
+			end
+			savedGhostCharacterProps = {}
+		end
+	end
+
+	local function anchorRealBodyAtOrigin(charModel, originCF)
+		if not charModel or not originCF then return end
+		local rootPart = charModel:FindFirstChild("HumanoidRootPart")
+		for _, desc in ipairs(charModel:GetDescendants()) do
+			if desc:IsA("BasePart") then
+				desc.AssemblyLinearVelocity = Vector3.zero
+				desc.AssemblyAngularVelocity = Vector3.zero
+				desc.Anchored = true
+			end
+		end
+		if rootPart and rootPart:IsA("BasePart") then
+			rootPart.CFrame = originCF
+		end
+	end
+
+	local function setGhostEnabled(enable, teleportOnDisable)
+		if isGhostEnabled == enable then return end
+		local charModel = player.Character
+		local rootPart = charModel and charModel:FindFirstChild("HumanoidRootPart")
+
+		if enable then
+			if not rootPart then return end
+			isGhostEnabled = true
+			ghostRealBodyOriginCFrame = rootPart.CFrame
+			ghostFreeCFrame = rootPart.CFrame
+			ghostFreeVelocity = Vector3.zero
+
+			savedGhostCameraType = camera.CameraType
+			savedGhostCameraSubject = camera.CameraSubject
+
+			anchorRealBodyAtOrigin(charModel, ghostRealBodyOriginCFrame)
+			setCharacterGhostStealth(charModel, true)
+			camera.CameraType = Enum.CameraType.Scriptable
+			animateSwitch(ghostToggleFrame, ghostToggleKnob, true)
+		else
+			local destCF = ghostFreeCFrame or (rootPart and rootPart.CFrame)
+			isGhostEnabled = false
+
+			if savedGhostCameraType then
+				camera.CameraType = savedGhostCameraType
+			else
+				camera.CameraType = Enum.CameraType.Custom
+			end
+			if savedGhostCameraSubject and savedGhostCameraSubject.Parent then
+				camera.CameraSubject = savedGhostCameraSubject
+			elseif humanoid then
+				camera.CameraSubject = humanoid
+			end
+			savedGhostCameraType = nil
+			savedGhostCameraSubject = nil
+
+			setCharacterGhostStealth(charModel, false)
+
+			if teleportOnDisable ~= false and destCF and rootPart and rootPart.Parent then
+				rootPart.AssemblyLinearVelocity = Vector3.zero
+				rootPart.AssemblyAngularVelocity = Vector3.zero
+				rootPart.CFrame = destCF
+				if bodyGyro and bodyGyro.Parent then
+					bodyGyro.CFrame = destCF
+				end
+			elseif ghostRealBodyOriginCFrame and rootPart and rootPart.Parent then
+				rootPart.CFrame = ghostRealBodyOriginCFrame
+			end
+
+			ghostRealBodyOriginCFrame = nil
+			ghostFreeCFrame = nil
+			ghostFreeVelocity = Vector3.zero
+			animateSwitch(ghostToggleFrame, ghostToggleKnob, false)
+		end
+	end
+	local function isTeammate(targetPlayer)
+		return isTeamCheckEnabled and player.Team ~= nil and targetPlayer.Team == player.Team
+	end
+
+	local function hasForceField(charModel)
+		return charModel and charModel:FindFirstChildOfClass("ForceField") ~= nil
+	end
+
+	local function isHumanoidAlive(hum)
+		return hum ~= nil and hum.Health > 0 and hum:GetState() ~= Enum.HumanoidStateType.Dead
+	end
+
+	local function restoreTargetPart(targetPart)
+		local saved = originalHitboxProps[targetPart]
+		if saved then
+			if targetPart and targetPart.Parent then
+				targetPart.Size = saved.Size
+				targetPart.CanCollide = saved.CanCollide
+				targetPart.CanTouch = saved.CanTouch
+				targetPart.CanQuery = saved.CanQuery
+				targetPart.Transparency = saved.Transparency
+				targetPart.Massless = saved.Massless
+			end
+			originalHitboxProps[targetPart] = nil
+		end
+	end
+
+	local function restoreAllTargetParts()
+		for targetPart in pairs(originalHitboxProps) do
+			restoreTargetPart(targetPart)
+		end
+	end
+
+	local function getTargetHitboxParts(charModel)
+		local parts = {}
+		if not charModel then return parts end
+		local mode = getEffectiveHitboxMode()
+		if mode == "HRP" or mode == "Both" then
+			local rootPart = charModel:FindFirstChild("HumanoidRootPart")
+			if rootPart and rootPart:IsA("BasePart") then
+				table.insert(parts, rootPart)
+			end
+		end
+		if mode == "Head" or mode == "Both" then
+			local headPart = charModel:FindFirstChild("Head")
+			if headPart and headPart:IsA("BasePart") then
+				table.insert(parts, headPart)
+			end
+		end
+		return parts
+	end
+
+	local function computeTargetHitboxSize(targetPart, savedSize)
+		local maxDim = Vector3.new(currentHitboxSize, currentHitboxSize, currentHitboxSize)
+		if not isShrinkHitboxEnabled then
+			return maxDim
+		end
+		local refPos = isGhostEnabled and ghostFreeCFrame and ghostFreeCFrame.Position
+			or (hrp and hrp.Parent and hrp.Position)
+			or (player.Character and player.Character:FindFirstChild("HumanoidRootPart") and player.Character.HumanoidRootPart.Position)
+		if not refPos then
+			return maxDim
+		end
+		local dist = (targetPart.Position - refPos).Magnitude
+		local alpha = math.clamp((dist - shrinkMinDist) / math.max(shrinkMaxDist - shrinkMinDist, 0.01), 0, 1)
+		local smoothAlpha = alpha * alpha * (3 - 2 * alpha)
+		return savedSize:Lerp(maxDim, smoothAlpha)
+	end
+
+	local function applyTargetHitbox(targetPart, dt)
+		if not originalHitboxProps[targetPart] then
+			originalHitboxProps[targetPart] = {
+				Size = targetPart.Size,
+				CanCollide = targetPart.CanCollide,
+				CanTouch = targetPart.CanTouch,
+				CanQuery = targetPart.CanQuery,
+				Transparency = targetPart.Transparency,
+				Massless = targetPart.Massless
+			}
+		end
+		local saved = originalHitboxProps[targetPart]
+
+		if targetPart.Name == "Head" then
+			for _, child in ipairs(targetPart:GetChildren()) do
+				if child:IsA("Weld") or child:IsA("Snap") or child:IsA("Motor6D") then
+					if child.Part1 == targetPart then
+						child.C0 = CFrame.new(child.C0.Position)
+						child.C1 = CFrame.new(child.C1.Position)
+					end
+				end
+			end
+		end
+
+		targetPart.CanCollide = false
+		targetPart.CanTouch = false
+		targetPart.CanQuery = true
+		targetPart.Massless = false
+		targetPart.Transparency = 0.75
+
+		local desiredSize = computeTargetHitboxSize(targetPart, saved.Size)
+		if isShrinkHitboxEnabled then
+			local stepAlpha = math.clamp((dt or 0.05) * 8, 0, 1)
+			targetPart.Size = targetPart.Size:Lerp(desiredSize, stepAlpha)
+		else
+			targetPart.Size = desiredSize
+		end
+	end
+
+	local function shouldGiveHitbox(plr, charModel, hum)
+		if not isHitboxEnabled or plr == player then
+			return false
+		end
+		if not charModel or not isHumanoidAlive(hum) then
+			return false
+		end
+		if isTeammate(plr) then
+			return false
+		end
+		if isFfCheckEnabled and hasForceField(charModel) then
+			return false
+		end
+		return true
+	end
+
+	local function refreshHitboxes(dt)
+		updateHitboxModeButtonVisual()
+		if not isHitboxEnabled then
+			restoreAllTargetParts()
+			return
+		end
+
+		local activeParts = {}
+		for _, plr in ipairs(Players:GetPlayers()) do
+			local charModel = plr.Character
+			local hum = charModel and charModel:FindFirstChildOfClass("Humanoid")
+			if shouldGiveHitbox(plr, charModel, hum) then
+				for _, part in ipairs(getTargetHitboxParts(charModel)) do
+					applyTargetHitbox(part, dt)
+					activeParts[part] = true
+				end
+			end
+		end
+
+		for part in pairs(originalHitboxProps) do
+			if not activeParts[part] then
+				restoreTargetPart(part)
+			end
+		end
+	end
+
+	local function getPlayerTeamColor(targetPlayer, isDead)
+		if isDead then
+			return DEAD_ESP_COLOR
+		end
+		local modeEntry = ESP_COLOR_MODES[espColorIndex]
+		if modeEntry and modeEntry.color then
+			return modeEntry.color
+		end
+		if targetPlayer.Team then
+			return targetPlayer.TeamColor.Color
+		end
+		return DEFAULT_ESP_COLOR
+	end
+
+	local function updateEspColorButtonVisual()
+		local modeEntry = ESP_COLOR_MODES[espColorIndex] or ESP_COLOR_MODES[1]
+		espColorBtn.Text = modeEntry.name
+		if modeEntry.color then
+			espColorBtn.TextColor3 = modeEntry.color
+		else
+			espColorBtn.TextColor3 = Color3.fromRGB(255, 255, 255)
+		end
+	end
+
+	local function shouldShowEspForPlayer(targetPlayer, targetHum)
+		if not isEspEnabled or targetPlayer == player then
+			return false
+		end
+		local isDead = not isHumanoidAlive(targetHum)
+		if isDead then
+			return true
+		end
+		if isTeammate(targetPlayer) then
+			return false
+		end
+		return true
+	end
+
+	local function removePlayerEspVisuals(targetPlayer)
+		local entry = espEntries[targetPlayer]
+		if not entry then return end
+		if entry.highlight then entry.highlight:Destroy() end
+		if entry.billboard then entry.billboard:Destroy() end
+		entry.highlight = nil
+		entry.billboard = nil
+		entry.nameLabel = nil
+		entry.healthLabel = nil
+		entry.attachedChar = nil
+	end
+
+	local function attachEspToCharacter(targetPlayer, charModel)
+		if not charModel then return end
+		removePlayerEspVisuals(targetPlayer)
+
+		local head = charModel:FindFirstChild("Head") or charModel:FindFirstChildWhichIsA("BasePart")
+		if not head then return end
+
+		local highlight = Instance.new("Highlight")
+		highlight.Name = "ZeroHubEspHighlight"
+		highlight.DepthMode = Enum.HighlightDepthMode.AlwaysOnTop
+		highlight.FillTransparency = 0.55
+		highlight.OutlineTransparency = 0
+		highlight.Adornee = charModel
+		highlight.Parent = screenGui
+
+		local billboard = Instance.new("BillboardGui")
+		billboard.Name = "ZeroHubEspTag"
+		billboard.Adornee = head
+		billboard.Size = UDim2.new(0, 150, 0, 36)
+		billboard.StudsOffset = Vector3.new(0, 2.6, 0)
+		billboard.AlwaysOnTop = true
+		billboard.Parent = screenGui
+
+		local nameLabel = Instance.new("TextLabel")
+		nameLabel.Name = "PlayerName"
+		nameLabel.Size = UDim2.new(1, 0, 0, 18)
+		nameLabel.Position = UDim2.new(0, 0, 0, 0)
+		nameLabel.BackgroundTransparency = 1
+		nameLabel.TextScaled = false
+		nameLabel.TextSize = 13
+		nameLabel.FontFace = Font.new([[rbxassetid://12187365364]], Enum.FontWeight.Bold, Enum.FontStyle.Normal)
+		nameLabel.TextStrokeTransparency = 0.25
+		nameLabel.Text = targetPlayer.DisplayName
+		nameLabel.Parent = billboard
+
+		local healthLabel = Instance.new("TextLabel")
+		healthLabel.Name = "PlayerHealth"
+		healthLabel.Size = UDim2.new(1, 0, 0, 16)
+		healthLabel.Position = UDim2.new(0, 0, 0, 17)
+		healthLabel.BackgroundTransparency = 1
+		healthLabel.TextScaled = false
+		healthLabel.TextSize = 12
+		healthLabel.FontFace = Font.new([[rbxassetid://12187365364]], Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+		healthLabel.TextStrokeTransparency = 0.25
+		healthLabel.Text = "HP: 100/100"
+		healthLabel.Parent = billboard
+
+		espEntries[targetPlayer] = {
+			highlight = highlight,
+			billboard = billboard,
+			nameLabel = nameLabel,
+			healthLabel = healthLabel,
+			attachedChar = charModel
+		}
+	end
+
+	local function refreshAllEsp()
+		for _, plr in ipairs(Players:GetPlayers()) do
+			if plr ~= player then
+				local charModel = plr.Character
+				local hum = charModel and charModel:FindFirstChildOfClass("Humanoid")
+				if charModel and shouldShowEspForPlayer(plr, hum) then
+					local entry = espEntries[plr]
+					if not entry or entry.attachedChar ~= charModel or not entry.highlight or not entry.highlight.Parent then
+						attachEspToCharacter(plr, charModel)
+					end
+					local isDead = not isHumanoidAlive(hum)
+					local teamCol = getPlayerTeamColor(plr, isDead)
+					entry = espEntries[plr]
+					if entry then
+						entry.highlight.FillColor = teamCol
+						entry.highlight.OutlineColor = teamCol
+						entry.nameLabel.TextColor3 = teamCol
+						entry.healthLabel.TextColor3 = teamCol
+						if hum then
+							entry.healthLabel.Text = isDead and "HP: DEAD (0)" or string.format("HP: %d/%d", math.max(0, math.floor(hum.Health + 0.5)), math.max(1, math.floor(hum.MaxHealth + 0.5)))
+						else
+							entry.healthLabel.Text = "HP: DEAD"
+						end
+					end
+				else
+					removePlayerEspVisuals(plr)
+				end
+			end
+		end
+	end
+
+	local function restoreCharHitboxParts(charModel)
+		if not charModel then return end
+		local rootPart = charModel:FindFirstChild("HumanoidRootPart")
+		if rootPart then restoreTargetPart(rootPart) end
+		local headPart = charModel:FindFirstChild("Head")
+		if headPart then restoreTargetPart(headPart) end
+	end
+
+	local function hookPlayerEsp(plr)
+		if plr == player then return end
+		plr.CharacterAdded:Connect(function(newChar)
+			restoreCharHitboxParts(newChar)
+			local hum = newChar:FindFirstChildOfClass("Humanoid")
+			if hum then
+				hum.Died:Connect(function()
+					restoreCharHitboxParts(newChar)
+					refreshHitboxes(0.05)
+				end)
+			end
+			task.wait(0.1)
+			refreshAllEsp()
+			refreshHitboxes(0.05)
+		end)
+		plr.CharacterRemoving:Connect(function(oldChar)
+			restoreCharHitboxParts(oldChar)
+		end)
+		plr:GetPropertyChangedSignal("Team"):Connect(function()
+			refreshAllEsp()
+			refreshHitboxes(0.05)
+		end)
+		plr:GetPropertyChangedSignal("TeamColor"):Connect(refreshAllEsp)
+	end
+
+	for _, plr in ipairs(Players:GetPlayers()) do
+		hookPlayerEsp(plr)
+	end
+	Players.PlayerAdded:Connect(hookPlayerEsp)
+	Players.PlayerRemoving:Connect(function(plr)
+		removePlayerEspVisuals(plr)
+		espEntries[plr] = nil
+		refreshHitboxes(0.05)
+	end)
+	local function setNoclipEnabled(enable)
+		if isNoclipEnabled == enable then return end
+		isNoclipEnabled = enable
+		animateSwitch(noclipToggleFrame, noclipToggleKnob, isNoclipEnabled)
+		if isNoclipEnabled then
+			applyNoclipStep()
+		else
+			restoreNoclipParts()
+		end
+	end
+
+	local function setEspEnabled(enable)
+		if isEspEnabled == enable then return end
+		isEspEnabled = enable
+		animateSwitch(espToggleFrame, espToggleKnob, isEspEnabled)
+		refreshAllEsp()
+	end
+
+	local function cycleEspColor()
+		espColorIndex = (espColorIndex % #ESP_COLOR_MODES) + 1
+		updateEspColorButtonVisual()
+		refreshAllEsp()
+	end
+
+	local function setTeamCheckEnabled(enable)
+		if isTeamCheckEnabled == enable then return end
+		isTeamCheckEnabled = enable
+		animateSwitch(teamCheckToggleFrame, teamCheckToggleKnob, isTeamCheckEnabled)
+		refreshAllEsp()
+		refreshHitboxes(0.05)
+	end
+
+	local function setHitboxEnabled(enable)
+		if isHitboxEnabled == enable then return end
+		isHitboxEnabled = enable
+		animateSwitch(hitboxToggleFrame, hitboxToggleKnob, isHitboxEnabled)
+		refreshHitboxes(0.05)
+	end
+
+	local function cycleHitboxMode()
+		hitboxModeIndex = (hitboxModeIndex % #HITBOX_PART_MODES) + 1
+		restoreAllTargetParts()
+		updateHitboxModeButtonVisual()
+		refreshHitboxes(0.05)
+	end
+
+	local function setShrinkHitboxEnabled(enable)
+		if isShrinkHitboxEnabled == enable then return end
+		isShrinkHitboxEnabled = enable
+		animateSwitch(shrinkHitboxToggleFrame, shrinkHitboxToggleKnob, isShrinkHitboxEnabled)
+		refreshHitboxes(0.05)
+	end
+
+	local function setFfCheckEnabled(enable)
+		if isFfCheckEnabled == enable then return end
+		isFfCheckEnabled = enable
+		animateSwitch(ffCheckToggleFrame, ffCheckToggleKnob, isFfCheckEnabled)
+		refreshHitboxes(0.05)
+	end
+
+	noclipToggleFrame.InputBegan:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+			setNoclipEnabled(not isNoclipEnabled)
+		end
+	end)
+
+	ghostToggleFrame.InputBegan:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+			setGhostEnabled(not isGhostEnabled, true)
+		end
+	end)
+
+	espToggleFrame.InputBegan:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+			setEspEnabled(not isEspEnabled)
+		end
+	end)
+
+	espColorBtn.MouseButton1Click:Connect(cycleEspColor)
+
+	teamCheckToggleFrame.InputBegan:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+			setTeamCheckEnabled(not isTeamCheckEnabled)
+		end
+	end)
+
+	hitboxToggleFrame.InputBegan:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+			setHitboxEnabled(not isHitboxEnabled)
+		end
+	end)
+
+	hitboxModeBtn.MouseButton1Click:Connect(cycleHitboxMode)
+
+	shrinkHitboxToggleFrame.InputBegan:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+			setShrinkHitboxEnabled(not isShrinkHitboxEnabled)
+		end
+	end)
+
+	ffCheckToggleFrame.InputBegan:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+			setFfCheckEnabled(not isFfCheckEnabled)
+		end
+	end)
+
+	local function isMouseOver(guiObject, mousePos)
+		local pos = guiObject.AbsolutePosition
+		local size = guiObject.AbsoluteSize
+		return mousePos.X >= pos.X and mousePos.X <= pos.X + size.X and
+			mousePos.Y >= pos.Y and mousePos.Y <= pos.Y + size.Y
+	end
+
+	local function clampWindowToScreen(pos)
+		local vp = camera.ViewportSize
+		local frameSize = main.AbsoluteSize
+		local minX = frameSize.X * 0.5
+		local maxX = math.max(minX, vp.X - (frameSize.X * 0.5))
+		local minY = frameSize.Y * 0.5 + GuiService:GetGuiInset().Y
+		local maxY = math.max(minY, vp.Y - (frameSize.Y * 0.5))
+
+		local absX = (pos.X.Scale * vp.X) + pos.X.Offset
+		local absY = (pos.Y.Scale * vp.Y) + pos.Y.Offset
+
+		local clampedX = math.clamp(absX, minX, maxX)
+		local clampedY = math.clamp(absY, minY, maxY)
+
+		return UDim2.new(0, clampedX, 0, clampedY)
+	end
+
+	local function setFrameOpen(open)
+		isFrameOpen = open
+		if isFrameOpen then
+			reopenBtn.Visible = false
+			main.Visible = true
+			main.Size = UDim2.new(0, 306, 0, 10)
+			TweenService:Create(main, TweenInfo.new(0.2, Enum.EasingStyle.Quart, Enum.EasingDirection.Out), {
+				Size = UDim2.new(0, 306, 0, 515)
+			}):Play()
+		else
+			local tween = TweenService:Create(main, TweenInfo.new(0.16, Enum.EasingStyle.Quart, Enum.EasingDirection.In), {
+				Size = UDim2.new(0, 306, 0, 10)
+			})
+			tween:Play()
+			tween.Completed:Connect(function()
+				if not isFrameOpen then
+					main.Visible = false
+					reopenBtn.Visible = true
+				end
+			end)
+		end
+	end
+
+	openCloseBtn.MouseButton1Click:Connect(function()
+		setFrameOpen(false)
+	end)
+
+	reopenBtn.MouseButton1Click:Connect(function()
+		setFrameOpen(true)
+	end)
+
+	local function updateSliderVisual(speedVal, animate)
+		local trackWidth = sliderFrame.AbsoluteSize.X
+		local knobWidth = sliderKnob.AbsoluteSize.X
+		if trackWidth <= 0 then trackWidth = 278 end
+		if knobWidth <= 0 then knobWidth = 30 end
+		local travel = trackWidth - knobWidth
+
+		local alpha = math.clamp((speedVal - minSpeed) / (maxSpeed - minSpeed), 0, 1)
+		local targetX = alpha * travel
+		local targetFillWidth = math.clamp(targetX + knobWidth, 10, trackWidth)
+
+		local displaySpeed = math.round(speedVal * 10) / 10
+		if displaySpeed == math.round(displaySpeed) then
+			speedInput.Text = tostring(math.round(displaySpeed))
+		else
+			speedInput.Text = string.format("%.1f", displaySpeed)
+		end
+
+		if animate then
+			local tInfo = TweenInfo.new(0.2, Enum.EasingStyle.Quart, Enum.EasingDirection.Out)
+			TweenService:Create(sliderKnob, tInfo, {
+				Position = UDim2.new(0, targetX, 0.5, -sliderKnob.AbsoluteSize.Y * 0.5)
+			}):Play()
+			TweenService:Create(fillBar, tInfo, {
+				Size = UDim2.new(0, targetFillWidth, 1, 0)
+			}):Play()
+		else
+			sliderKnob.Position = UDim2.new(0, targetX, 0.5, -sliderKnob.AbsoluteSize.Y * 0.5)
+			fillBar.Size = UDim2.new(0, targetFillWidth, 1, 0)
+		end
+	end
+
+	local function handleSliderInput(mouseX)
+		local trackPos = sliderFrame.AbsolutePosition.X
+		local trackWidth = sliderFrame.AbsoluteSize.X
+		local knobWidth = sliderKnob.AbsoluteSize.X
+		local travel = trackWidth - knobWidth
+		if travel <= 0 then return end
+
+		local relX = mouseX - trackPos - (knobWidth * 0.5)
+		local alpha = math.clamp(relX / travel, 0, 1)
+		local rawVal = minSpeed + alpha * (maxSpeed - minSpeed)
+		currentSpeed = math.round(rawVal)
+
+		local targetX = alpha * travel
+		sliderKnob.Position = UDim2.new(0, targetX, 0.5, -sliderKnob.AbsoluteSize.Y * 0.5)
+		fillBar.Size = UDim2.new(0, math.clamp(targetX + knobWidth, 10, trackWidth), 1, 0)
+		speedInput.Text = tostring(currentSpeed)
+	end
+
+	local function updateHitboxSliderVisual(sizeVal, animate)
+		local trackWidth = hitboxSliderFrame.AbsoluteSize.X
+		local knobWidth = hitboxSliderKnob.AbsoluteSize.X
+		if trackWidth <= 0 then trackWidth = 278 end
+		if knobWidth <= 0 then knobWidth = 30 end
+		local travel = trackWidth - knobWidth
+
+		local alpha = math.clamp((sizeVal - minHitboxSize) / (maxHitboxSize - minHitboxSize), 0, 1)
+		local targetX = alpha * travel
+		local targetFillWidth = math.clamp(targetX + knobWidth, 10, trackWidth)
+
+		hitboxSizeInput.Text = tostring(math.round(sizeVal))
+
+		if animate then
+			local tInfo = TweenInfo.new(0.2, Enum.EasingStyle.Quart, Enum.EasingDirection.Out)
+			TweenService:Create(hitboxSliderKnob, tInfo, {
+				Position = UDim2.new(0, targetX, 0.5, -hitboxSliderKnob.AbsoluteSize.Y * 0.5)
+			}):Play()
+			TweenService:Create(hitboxFillBar, tInfo, {
+				Size = UDim2.new(0, targetFillWidth, 1, 0)
+			}):Play()
+		else
+			hitboxSliderKnob.Position = UDim2.new(0, targetX, 0.5, -hitboxSliderKnob.AbsoluteSize.Y * 0.5)
+			hitboxFillBar.Size = UDim2.new(0, targetFillWidth, 1, 0)
+		end
+	end
+
+	local function handleHitboxSliderInput(mouseX)
+		local trackPos = hitboxSliderFrame.AbsolutePosition.X
+		local trackWidth = hitboxSliderFrame.AbsoluteSize.X
+		local knobWidth = hitboxSliderKnob.AbsoluteSize.X
+		local travel = trackWidth - knobWidth
+		if travel <= 0 then return end
+
+		local relX = mouseX - trackPos - (knobWidth * 0.5)
+		local alpha = math.clamp(relX / travel, 0, 1)
+		local rawVal = minHitboxSize + alpha * (maxHitboxSize - minHitboxSize)
+		currentHitboxSize = math.round(rawVal)
+
+		local targetX = alpha * travel
+		hitboxSliderKnob.Position = UDim2.new(0, targetX, 0.5, -hitboxSliderKnob.AbsoluteSize.Y * 0.5)
+		hitboxFillBar.Size = UDim2.new(0, math.clamp(targetX + knobWidth, 10, trackWidth), 1, 0)
+		hitboxSizeInput.Text = tostring(currentHitboxSize)
+		refreshHitboxes(0.05)
+	end
+
+	sliderFrame.InputBegan:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+			isDraggingSlider = true
+			handleSliderInput(input.Position.X)
+		end
+	end)
+
+	sliderKnob.InputBegan:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+			isDraggingSlider = true
+			handleSliderInput(input.Position.X)
+		end
+	end)
+
+	hitboxSliderFrame.InputBegan:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+			isDraggingHitboxSlider = true
+			handleHitboxSliderInput(input.Position.X)
+		end
+	end)
+
+	hitboxSliderKnob.InputBegan:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+			isDraggingHitboxSlider = true
+			handleHitboxSliderInput(input.Position.X)
+		end
+	end)
+
+	sliderKnob.MouseEnter:Connect(function()
+		if not isDraggingSlider then
+			TweenService:Create(sliderKnob, TweenInfo.new(0.15, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+				BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+			}):Play()
+		end
+	end)
+
+	sliderKnob.MouseLeave:Connect(function()
+		if not isDraggingSlider then
+			TweenService:Create(sliderKnob, TweenInfo.new(0.2, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+				BackgroundColor3 = Color3.fromRGB(240, 240, 240)
+			}):Play()
+		end
+	end)
+
+	hitboxSliderKnob.MouseEnter:Connect(function()
+		if not isDraggingHitboxSlider then
+			TweenService:Create(hitboxSliderKnob, TweenInfo.new(0.15, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+				BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+			}):Play()
+		end
+	end)
+
+	hitboxSliderKnob.MouseLeave:Connect(function()
+		if not isDraggingHitboxSlider then
+			TweenService:Create(hitboxSliderKnob, TweenInfo.new(0.2, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+				BackgroundColor3 = Color3.fromRGB(240, 240, 240)
+			}):Play()
+		end
+	end)
+
+	if speedInput:IsA("TextBox") then
+		speedInput.FocusLost:Connect(function()
+			local num = tonumber(speedInput.Text)
+			if num and num > 0 then
+				currentSpeed = math.clamp(num, 1, 100)
+				updateSliderVisual(math.clamp(currentSpeed, minSpeed, maxSpeed), true)
+				speedInput.Text = tostring(currentSpeed)
+			else
+				updateSliderVisual(currentSpeed, true)
+			end
+		end)
+	end
+
+	if hitboxSizeInput:IsA("TextBox") then
+		hitboxSizeInput.FocusLost:Connect(function()
+			local num = tonumber(hitboxSizeInput.Text)
+			if num and num > 0 then
+				currentHitboxSize = math.clamp(math.round(num), 1, 100)
+				updateHitboxSliderVisual(math.clamp(currentHitboxSize, minHitboxSize, maxHitboxSize), true)
+				hitboxSizeInput.Text = tostring(currentHitboxSize)
+				refreshHitboxes(0.05)
+			else
+				updateHitboxSliderVisual(currentHitboxSize, true)
+			end
+		end)
+	end
+
+	function setFlyState(enable)
+		if isFlying == enable then return end
+		isFlying = enable
+		animateSwitch(toggleFrame, toggleKnob, isFlying)
+		if isFlying then
+			startFlight()
+		else
+			stopFlight()
+		end
+	end
+
+	toggleFrame.InputBegan:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+			setFlyState(not isFlying)
+		end
+	end)
+
+	main.InputBegan:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+			local pos = input.Position
+			if isMouseOver(sliderFrame, pos) or isMouseOver(toggleFrame, pos) or
+				isMouseOver(flyKeyInput, pos) or isMouseOver(noclipToggleFrame, pos) or
+				isMouseOver(ghostToggleFrame, pos) or isMouseOver(espToggleFrame, pos) or
+				isMouseOver(espColorBtn, pos) or isMouseOver(teamCheckToggleFrame, pos) or
+				isMouseOver(hitboxToggleFrame, pos) or isMouseOver(hitboxModeBtn, pos) or
+				isMouseOver(shrinkHitboxToggleFrame, pos) or isMouseOver(ffCheckToggleFrame, pos) or
+				isMouseOver(hitboxSliderFrame, pos) or isMouseOver(hitboxSizeInput, pos) or
+				isMouseOver(speedInput, pos) or isMouseOver(openCloseBtn, pos) then
+				return
+			end
+
+			isDraggingWindow = true
+			dragStart = input.Position
+			frameStartPos = main.Position
+		end
+	end)
+
+	UserInputService.InputBegan:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.Keyboard and not UserInputService:GetFocusedTextBox() then
+			if input.KeyCode == flyToggleKey then
+				setFlyState(not isFlying)
+			end
+		end
+	end)
+
+	UserInputService.InputChanged:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseMovement or input.UserInputType == Enum.UserInputType.Touch then
+			if isDraggingWindow then
+				local delta = input.Position - dragStart
+				local target = UDim2.new(
+					frameStartPos.X.Scale, frameStartPos.X.Offset + delta.X,
+					frameStartPos.Y.Scale, frameStartPos.Y.Offset + delta.Y
+				)
+				TweenService:Create(main, TweenInfo.new(0.06, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+					Position = target
+				}):Play()
+			elseif isDraggingSlider then
+				handleSliderInput(input.Position.X)
+			elseif isDraggingHitboxSlider then
+				handleHitboxSliderInput(input.Position.X)
+			end
+		end
+	end)
+
+	UserInputService.InputEnded:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+			if isDraggingWindow then
+				isDraggingWindow = false
+				local clamped = clampWindowToScreen(main.Position)
+				TweenService:Create(main, TweenInfo.new(0.18, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+					Position = clamped
+				}):Play()
+			end
+			if isDraggingSlider then
+				isDraggingSlider = false
+				updateSliderVisual(currentSpeed, true)
+			end
+			if isDraggingHitboxSlider then
+				isDraggingHitboxSlider = false
+				updateHitboxSliderVisual(currentHitboxSize, true)
+			end
+		end
+	end)
+
+	local function cleanupMovers()
+		if bodyVelocity and bodyVelocity.Parent then
+			bodyVelocity:Destroy()
+		end
+		bodyVelocity = nil
+		if bodyGyro and bodyGyro.Parent then
+			bodyGyro:Destroy()
+		end
+		bodyGyro = nil
+	end
+
+	function startFlight()
+		character = player.Character
+		if not character then return end
+		humanoid = character:FindFirstChildOfClass("Humanoid")
+		hrp = character:FindFirstChild("HumanoidRootPart")
+		if not humanoid or not hrp then return end
+
+		cleanupMovers()
+
+		humanoid.PlatformStand = true
+		humanoid:ChangeState(Enum.HumanoidStateType.Physics)
+
+		local bv = Instance.new("BodyVelocity")
+		bv.Name = "FlyVelocity"
+		bv.MaxForce = Vector3.new(9e9, 9e9, 9e9)
+		bv.Velocity = Vector3.zero
+		bv.Parent = hrp
+		bodyVelocity = bv
+
+		local bg = Instance.new("BodyGyro")
+		bg.Name = "FlyGyro"
+		bg.MaxTorque = Vector3.new(9e9, 9e9, 9e9)
+		bg.P = 15000
+		bg.D = 600
+		bg.CFrame = hrp.CFrame
+		bg.Parent = hrp
+		bodyGyro = bg
+
+		currentVelocity = Vector3.zero
+	end
+
+	function stopFlight()
+		cleanupMovers()
+		if humanoid and humanoid.Parent then
+			humanoid.PlatformStand = false
+			humanoid:ChangeState(Enum.HumanoidStateType.Running)
+		end
+		currentVelocity = Vector3.zero
+	end
+	RunService.Stepped:Connect(function()
+		if isNoclipEnabled then
+			applyNoclipStep()
+		end
+	end)
+
+	local featureAccumulator = 0
+
+	RunService.RenderStepped:Connect(function(dt)
+		if isGhostEnabled and character and character.Parent then
+			if ghostRealBodyOriginCFrame then
+				anchorRealBodyAtOrigin(character, ghostRealBodyOriginCFrame)
+			end
+			setCharacterGhostStealth(character, true)
+
+			if not ghostFreeCFrame then
+				ghostFreeCFrame = (hrp and hrp.CFrame) or camera.CFrame
+			end
+
+			local fwd = 0
+			local side = 0
+			local vert = 0
+
+			if not UserInputService:GetFocusedTextBox() then
+				if UserInputService:IsKeyDown(Enum.KeyCode.W) or UserInputService:IsKeyDown(Enum.KeyCode.Up) then
+					fwd = fwd + 1
+				end
+				if UserInputService:IsKeyDown(Enum.KeyCode.S) or UserInputService:IsKeyDown(Enum.KeyCode.Down) then
+					fwd = fwd - 1
+				end
+				if UserInputService:IsKeyDown(Enum.KeyCode.D) or UserInputService:IsKeyDown(Enum.KeyCode.Right) then
+					side = side + 1
+				end
+				if UserInputService:IsKeyDown(Enum.KeyCode.A) or UserInputService:IsKeyDown(Enum.KeyCode.Left) then
+					side = side - 1
+				end
+				if UserInputService:IsKeyDown(Enum.KeyCode.E) or UserInputService:IsKeyDown(Enum.KeyCode.Space) then
+					vert = vert + 1
+				end
+				if UserInputService:IsKeyDown(Enum.KeyCode.Q) or UserInputService:IsKeyDown(Enum.KeyCode.LeftControl) then
+					vert = vert - 1
+				end
+			end
+
+			local camCF = camera.CFrame
+			local moveDir = (camCF.LookVector * fwd) + (camCF.RightVector * side) + Vector3.new(0, vert, 0)
+			local ghostSpeed = math.max(currentSpeed * baseStudsPerSec, 35)
+			local targetVel = moveDir.Magnitude > 0.01 and (moveDir.Unit * ghostSpeed) or Vector3.zero
+			ghostFreeVelocity = ghostFreeVelocity:Lerp(targetVel, math.clamp(dt * 14, 0, 1))
+
+			local nextPos = ghostFreeCFrame.Position + (ghostFreeVelocity * dt)
+			ghostFreeCFrame = CFrame.lookAt(nextPos, nextPos + camCF.LookVector)
+			camera.CameraType = Enum.CameraType.Scriptable
+			camera.CFrame = ghostFreeCFrame
+		end
+
+		local sittingNow = isLocalPlayerSitting()
+		if sittingNow ~= lastLocalSittingState then
+			lastLocalSittingState = sittingNow
+			updateHitboxModeButtonVisual()
+			if isHitboxEnabled then
+				restoreAllTargetParts()
+				refreshHitboxes(dt)
+			end
+		end
+
+		featureAccumulator = featureAccumulator + dt
+		if featureAccumulator >= 0.05 then
+			local stepDt = featureAccumulator
+			featureAccumulator = 0
+			if isEspEnabled then
+				refreshAllEsp()
+			end
+			if isHitboxEnabled then
+				refreshHitboxes(stepDt)
+			end
+		end
+
+		if not isFlying or isGhostEnabled then return end
+		if not character or not humanoid or not hrp or not hrp.Parent then
+			return
+		end
+
+		local fwd = 0
+		local side = 0
+
+		if not UserInputService:GetFocusedTextBox() then
+			if UserInputService:IsKeyDown(Enum.KeyCode.W) or UserInputService:IsKeyDown(Enum.KeyCode.Up) then
+				fwd = fwd + 1
+			end
+			if UserInputService:IsKeyDown(Enum.KeyCode.S) or UserInputService:IsKeyDown(Enum.KeyCode.Down) then
+				fwd = fwd - 1
+			end
+			if UserInputService:IsKeyDown(Enum.KeyCode.D) or UserInputService:IsKeyDown(Enum.KeyCode.Right) then
+				side = side + 1
+			end
+			if UserInputService:IsKeyDown(Enum.KeyCode.A) or UserInputService:IsKeyDown(Enum.KeyCode.Left) then
+				side = side - 1
+			end
+		end
+
+		local camCF = camera.CFrame
+		local camLook = camCF.LookVector
+		local camRight = camCF.RightVector
+
+		local moveDir = Vector3.zero
+		if fwd ~= 0 then
+			moveDir = moveDir + (camLook * fwd)
+		end
+		if side ~= 0 then
+			moveDir = moveDir + (camRight * side)
+		end
+
+		if fwd == 0 and side == 0 and UserInputService.TouchEnabled and not UserInputService.MouseEnabled then
+			if humanoid.MoveDirection.Magnitude > 0.1 then
+				local joyFlat = Vector3.new(humanoid.MoveDirection.X, 0, humanoid.MoveDirection.Z)
+				local flatCamLook = Vector3.new(camLook.X, 0, camLook.Z)
+				local joyForwardAmount = 0
+				if flatCamLook.Magnitude > 0.001 then
+					joyForwardAmount = math.clamp(joyFlat:Dot(flatCamLook.Unit), -1, 1)
+				end
+				moveDir = joyFlat + Vector3.new(0, camLook.Y * joyForwardAmount, 0)
+			end
+		end
+
+		local maxSpeedStuds = currentSpeed * baseStudsPerSec
+		local targetVel = Vector3.zero
+		if moveDir.Magnitude > 0.01 then
+			targetVel = moveDir.Unit * maxSpeedStuds
+		end
+
+		local accel = (targetVel.Magnitude > 0) and 14 or 10
+		currentVelocity = currentVelocity:Lerp(targetVel, math.clamp(dt * accel, 0, 1))
+		if currentVelocity.Magnitude < 0.05 and targetVel.Magnitude == 0 then
+			currentVelocity = Vector3.zero
+		end
+
+		if bodyVelocity and bodyVelocity.Parent then
+			bodyVelocity.Velocity = currentVelocity
+		end
+
+		if bodyGyro and bodyGyro.Parent then
+			local lookTarget = hrp.Position + camLook
+			local targetCF = CFrame.lookAt(hrp.Position, lookTarget)
+			local strafeRatio = math.clamp(currentVelocity:Dot(camRight) / math.max(maxSpeedStuds, 1), -1, 1)
+			local roll = -math.rad(16) * strafeRatio
+			bodyGyro.CFrame = bodyGyro.CFrame:Lerp(targetCF * CFrame.Angles(0, 0, roll), math.clamp(dt * 15, 0, 1))
+		end
+	end)
+
+	local function onCharacterAdded(newChar)
+		character = newChar
+		humanoid = newChar:WaitForChild("Humanoid")
+		hrp = newChar:WaitForChild("HumanoidRootPart")
+		savedCollideParts = {}
+		savedGhostCharacterProps = {}
+		lastLocalSittingState = isLocalPlayerSitting()
+		updateHitboxModeButtonVisual()
+
+		if isGhostEnabled then
+			setGhostEnabled(false, false)
+		end
+
+		if isFlying then
+			startFlight()
+		end
+
+		humanoid:GetPropertyChangedSignal("Sit"):Connect(function()
+			lastLocalSittingState = isLocalPlayerSitting()
+			updateHitboxModeButtonVisual()
+			if isHitboxEnabled then
+				restoreAllTargetParts()
+				refreshHitboxes(0.05)
+			end
+		end)
+
+		humanoid.Died:Connect(function()
+			cleanupMovers()
+			restoreNoclipParts()
+			if isGhostEnabled then
+				setGhostEnabled(false, false)
+			end
+			if isFlying then
+				setFlyState(false)
+			end
+		end)
+	end
+
+	if player.Character then
+		onCharacterAdded(player.Character)
+	end
+	player.CharacterAdded:Connect(onCharacterAdded)
+
+	updateSliderVisual(currentSpeed, false)
+	updateHitboxSliderVisual(currentHitboxSize, false)
+	updateEspColorButtonVisual()
+	updateHitboxModeButtonVisual()
+	flyKeyInput.Text = flyToggleKey.Name
+	toggleFrame.BackgroundColor3 = COLOR_TOGGLE_OFF
+	toggleKnob.Position = UDim2.new(0, 0, 0, 0)
+	noclipToggleFrame.BackgroundColor3 = COLOR_TOGGLE_OFF
+	noclipToggleKnob.Position = UDim2.new(0, 0, 0, 0)
+	ghostToggleFrame.BackgroundColor3 = COLOR_TOGGLE_OFF
+	ghostToggleKnob.Position = UDim2.new(0, 0, 0, 0)
+	espToggleFrame.BackgroundColor3 = COLOR_TOGGLE_OFF
+	espToggleKnob.Position = UDim2.new(0, 0, 0, 0)
+	teamCheckToggleFrame.BackgroundColor3 = COLOR_TOGGLE_OFF
+	teamCheckToggleKnob.Position = UDim2.new(0, 0, 0, 0)
+	hitboxToggleFrame.BackgroundColor3 = COLOR_TOGGLE_OFF
+	hitboxToggleKnob.Position = UDim2.new(0, 0, 0, 0)
+	shrinkHitboxToggleFrame.BackgroundColor3 = COLOR_TOGGLE_OFF
+	shrinkHitboxToggleKnob.Position = UDim2.new(0, 0, 0, 0)
+	ffCheckToggleFrame.BackgroundColor3 = COLOR_TOGGLE_OFF
+	ffCheckToggleKnob.Position = UDim2.new(0, 0, 0, 0)
+end
+task.spawn(C_4)
+
+local function C_5()
+	local script = G2L["5"]
+	setclipboard("https://discord.gg/zerohubcc")
+end
+task.spawn(C_5)
+
+return G2L["1"], require
